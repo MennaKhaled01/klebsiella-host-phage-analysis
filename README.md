@@ -5,9 +5,10 @@ This repository covers three steps:
 2. Analysing six Klebsiella phage genomes (CheckV/seqkit QC, Pharokka annotation, receptor-binding protein (RBP) candidate screening, lifestyle and safety checks).
 3. Relating the phage candidates to host genomic features (KL/OL, ST, AMR, defence context).
 
-![Figure 1](results/fig1populationresistance.png)
+<img width="2180" height="1617" alt="fig1_population_resistance" src="https://github.com/user-attachments/assets/a4d9df1f-b3cd-4e7d-843f-e53259622522" />
 
-![Figure 2](results/fig2defencesystems.png)
+<img width="2397" height="1159" alt="fig2_defence_systems" src="https://github.com/user-attachments/assets/89ee3564-3296-44c1-8c74-bdafe8b2f7c9" />
+
 
 ## Contents
 
@@ -17,8 +18,6 @@ This repository covers three steps:
 - [Step 1: K. pneumoniae genomes](#step-1-k-pneumoniae-genomes)
 - [Step 2: Klebsiella phage genomes](#step-2-klebsiella-phage-genomes)
 - [Step 3: Host–phage correlation](#step-3-hostphage-correlation)
-- [Notes and caveats](#notes-and-caveats)
-- [Planned work](#planned-work)
 - [Tools](#tools)
 
 ## Dataset
@@ -61,7 +60,7 @@ export DB_DIR=./databases
 bash host_pipeline/00_setup_environments.sh ./results
 ```
 
-01setuptypingenv.sh rebuilds only kptyping and the AMRFinderPlus database. Recorded versions: CheckM2 1.1.0, mlst 2.35.0, Kaptive 3.3.2, AMRFinderPlus 4.2.7 (database 2026-10-29.1), DefenseFinder 3.0.0 (models 3.1.0). No script creates the DefenseFinder environment or downloads its models. For the phage side, download the Pharokka, CheckV and AMRFinderPlus databases and build phageenv and safetyenv (Python 3.8, scikit-learn==0.23.1, numpy==1.23.5, needed by BACPHLIP). phage_env.yml does not list matplotlib, which step 10 needs.
+01_setup_typing_env.sh rebuilds only kptyping and the AMRFinderPlus database. Recorded versions: CheckM2 1.1.0, mlst 2.35.0, Kaptive 3.3.2, AMRFinderPlus 4.2.7 (database 2026-10-29.1), DefenseFinder 3.0.0 (models 3.1.0). No script creates the DefenseFinder environment or downloads its models. For the phage side, download the Pharokka, CheckV and AMRFinderPlus databases and build phageenv and safetyenv (Python 3.8, scikit-learn==0.23.1, numpy==1.23.5, needed by BACPHLIP). phage_env.yml does not list matplotlib, which step 10 needs.
 
 ## Step 1: K. pneumoniae genomes
 
@@ -158,25 +157,6 @@ conda run -n phage_env python3 phage_pipeline/10_generate_figures.py --phage-wor
 - phagehostpriority_matrix.tsv pairs every phage with the six most common host KL/OL groups. It is a context table: nothing in it links a phage to a capsule type.
 
 How to read this. Host surface, clone and AMR context shows which clinically important backgrounds a phage panel would need to cover. It does not show lytic activity, adsorption or host range. Even when a phage matches a common capsule type, anti-phage defence systems and surface variation can change susceptibility. RBP, lifestyle and safety calls are computational screens; confirm them with plaque and host-range assays and structural or functional checks before any therapeutic conclusion.
-
-## Notes and caveats
-
-- Use skani triangle -E to get the edge list that 06buildmaster_table.py expects.
-- ANI clusters (99.5, 99.9, 99.99 %) are single-linkage and can chain intermediate genomes.
-- Carbapenemase prevalence differs between the two BioProjects (PRJEB114677: 59/67, 88.1 %; PRJNA689413: 19/34, 55.9 %), so pooled prevalences describe this collection, not Egyptian K. pneumoniae in general. Some isolates may be epidemiologically linked (47 of the 103 genomes fall in one 99.5 % ANI cluster).
-- Draft short-read assemblies can split porin loci, operons and defence islands across contigs. Genomic calls do not replace MIC testing, and the statistical comparisons are not adjusted for lineage.
-- Every blaGES allele is counted as a carbapenemase and an ESBL by 06buildmaster_table.py; none occur here, but the rule would over-call elsewhere.
-- 05, 06 and 07 exclude SAMEA123108066|SAMEA123108081 by default. These match none of the GCF_… IDs used here.
-- The stored DefenseFinder outputs are in phageannotation/defensefinder/<acc>/, while 07run_defensefinder.sh writes to runs/<acc>/ and calls defensefinder; check the command name against your installed version.
-- Phage scripts: step 08 treats a missing RBP hit as "divergent" and applies a 70 % identity rule without a coverage filter; step 06b uses ANI cut-offs that are not taxonomic criteria (use VIRIDIC or vClust for genus/species); step 09 labels RBP architecture from the RBP count alone; --rbp-blast in step 09 expects <sample>|<protein> subject IDs that the host protein files lack; and steps 09–10 are not in run_pipeline.sh.
-
-## Planned work
-
-- Core-genome / core-SNP phylogeny, to adjust the defence and resistance comparisons for population structure.
-- Archive the raw Kaptive tables and per-isolate AMRFinderPlus outputs (typing/amr/ is empty).
-- Prophage calling in the host genomes (geNomad, VirSorter2 or PHASTEST), plasmid typing and virulence typing (Kleborate).
-- Add the phage ANI, RBP-similarity and synthesis results, and PubMLST checks of the three unassigned STs.
-- Add a LICENSE file and a defence-summary script.
 
 ## Tools
 
