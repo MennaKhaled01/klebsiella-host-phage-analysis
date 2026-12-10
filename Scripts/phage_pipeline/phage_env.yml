@@ -1,0 +1,15 @@
+name: phage_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pharokka
+  - dnaapler
+  - checkv
+  - seqkit
+  - skani
+  - diamond
+  - biopython
+  - pandas
