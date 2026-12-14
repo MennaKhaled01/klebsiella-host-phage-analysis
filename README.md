@@ -126,7 +126,7 @@ bash phage_pipeline/run_pipeline.sh \
   --data-dir ./phages_raw/ncbi_dataset/data --threads 4 --skip-done
 ```
 
-Results available in `phage_results/`:
+Results available in Phage_work/:
 
 | Phage | RBP candidates (annotated + unannotated) | tRNAs | BACPHLIP virulent | Lysogeny-like flag |
 |---|---|---|---|---|
