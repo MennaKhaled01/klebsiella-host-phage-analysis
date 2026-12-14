@@ -1,0 +1,66 @@
+NC_047994.1.trna1 (38743-38817)	Length: 75 bp
+Type: Met	Anticodon: CAT at 33-35 (38775-38777)	Score: 60.9
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    
+Seq: GGCCCTGTAGCTCAATGGGAGAGCTGTCGGCTCATAACCGATAGGtAGCTGGATCGAAACCAGCCAGGGCCACCA
+Str: >>>>>>>..>>>>.......<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna2 (38820-38894)	Length: 75 bp
+Type: Arg	Anticodon: TCT at 34-36 (38853-38855)	Score: 57.0
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    
+Seq: GTCTTTATGGTGTAATGGAtAGCACAGGAGTCTTCTAAACTCTTAGTCAAGGTTCGATTCCTTGTAAAGACACCA
+Str: >>>>>>>..>>>>........<<<<.>>>>>.......<<<<<....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna3 (39224-39309)	Length: 86 bp
+Type: Ser	Anticodon: GCT at 34-36 (39257-39259)	Score: 56.2
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *    |    *
+Seq: GGTAGATTGGTGAAATGGTaGCCACGACAGTTTGCTAAACTGTAGTCGGAAACGGCGTGTAGGTTCGAGTCCTACATCTACCGCCA
+Str: >>>>>>>..>>>..........<<<.>>>>>.......<<<<<.>>>>....<<<<..>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna4 (39440-39527)	Length: 88 bp
+Type: Tyr	Anticodon: GTA at 36-38 (39475-39477)	Score: 43.8
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *    |    *  
+Seq: GGTGAGTTaatTCCGTAGGGGTAGCGGGGCAGACTGTAAATCTGTTATCattGCGATTcGGGTGGTTCGACTCCATCACTCACCACCA
+Str: >>>>>>>.....>>>>.......<<<<.>>>>>.......<<<<<.>>>...><<<<...>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna5 (39534-39619)	Length: 86 bp
+Type: Asn	Anticodon: GTT at 34-36 (39567-39569)	Score: 63.1
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *    |    *
+Seq: GATGAGTTGGCTGAATGGTtTAAGCGGCGGACTGTTAATCCGTGTTCGAAAGAACGaTATAGGTTCAAATCCTATACTCATCGCCA
+Str: >>>>>>>..>>>..........<<<.>>>>>.......<<<<<>>>>....<<<<...>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna6 (39711-39785)	Length: 75 bp
+Type: Thr	Anticodon: TGT at 34-36 (39744-39746)	Score: 50.1
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    
+Seq: GCTCCTATAGTATAATGGCtATTACAACGGTTTTGTAATCCGTGGATCTCTGTTCGATTCAGAGTGGGAGCACCA
+Str: >>>>>>>..>>>..........<<<.>>>>.........<<<<....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna7 (40813-40886)	Length: 74 bp
+Type: Gly	Anticodon: TCC at 33-35 (40845-40847)	Score: 59.2
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |   
+Seq: GCGTTCTTGGTGTAGCGGTAGCATTCCGTCCTTCCAAGTCGGCGGCACGAGTTCGATCCTCGTAGAACGCtccA
+Str: >>>>>>>..>>>>.......<<<<.>>>.>.......<.<<<....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna8 (40985-41060)	Length: 76 bp
+Type: Gln	Anticodon: TTG at 35-37 (41019-41021)	Score: 49.8
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *
+Seq: TGGTTTGTAGTGTAGTCaGGTAGCACACGACACTTTGACTGTCGTAGGTTTGGTTCAAATCCAGACAGACCAGCCA
+Str: >>>>>>>..>>>>.........<<<<.>>>>>.......<<<<<....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna9 (41155-41231)	Length: 77 bp
+Type: Pro	Anticodon: TGG at 35-37 (41189-41191)	Score: 71.5
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    * 
+Seq: CGGAATTTAGCTCAGTTtGGTAGAGTGTACGCTTTGGGAGCGTATTGtCGCAGGTTCGAATCCTGCAATTCCGACCA
+Str: >>>>>>>..>>>>.........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna10 (41238-41311)	Length: 74 bp
+Type: Ile	Anticodon: GAT at 33-35 (41270-41272)	Score: 64.2
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |   
+Seq: TGTTTCGTAGTTCAATGGTAGAACCCACGACTGATAATCGTGAGATACAAGTTCGATTCTTGTCGAAACAACCA
+Str: >>>>>>>..>>>>.......<<<<.>>>>>.......<<<<<....>>>>>.......<<<<<<<<<<<<....
+
+NC_047994.1.trna11 (41391-41468)	Length: 78 bp
+Type: Met	Anticodon: CAT at 36-38 (41426-41428)	Score: 47.3
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *  
+Seq: GCGGGATAGAGGAGTCtGGTcgTCCTCGCCAGTTTCATATGCTGGAGAtCATCGGTTCAAATCCGATTCCCGCctcCA
+Str: >>>>>>..>>>>...........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<.....
+

@@ -1,0 +1,4 @@
+phage_a	phage_b	ani	min_aligned_fraction	reading
+GCF_025630505.1	GCF_026411405.1	97.61	85.4	same species range
+GCF_020475275.1	GCF_025630505.1	98.5	89.5	same species range
+GCF_020475275.1	GCF_026411405.1	98.63	96.7	same species range

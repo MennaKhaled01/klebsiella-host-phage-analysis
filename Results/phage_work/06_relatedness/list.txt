@@ -1,0 +1,6 @@
+/mnt/d/klebsiella/Results/phage_work/fasta/GCA_017347925.1.fna
+/mnt/d/klebsiella/Results/phage_work/fasta/GCA_032446425.1.fna
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_003308535.1.fna
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_020475275.1.fna
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_025630505.1.fna
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_026411405.1.fna

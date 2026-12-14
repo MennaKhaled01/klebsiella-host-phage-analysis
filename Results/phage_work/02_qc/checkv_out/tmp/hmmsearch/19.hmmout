@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+OR502445.1_141       -          Pfam-B_16763         PB016763     0.00066   15.6   1.1    0.0018   14.2   1.1   2.0   1   1   0   1   1   1   1 # 116146 # 116844 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/19.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/19.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/19.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:44 2026
+# [ok]

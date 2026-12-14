@@ -1,0 +1,32 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_047994.1_73       -          VOG12624             -            6.1e-52  169.0   0.8   8.2e-52  168.6   0.8   1.2   1   0   0   1   1   1   1 # 36127 # 36480 # -1 # partial=00
+NC_047994.1_128      -          VOG12627             -            1.8e-75  247.7   1.1     2e-75  247.6   1.1   1.0   1   0   0   1   1   1   1 # 88918 # 89349 # -1 # partial=00
+NC_047994.1_215      -          VOG12656             -            2.4e-60  196.2   0.1   2.6e-60  196.0   0.1   1.0   1   0   0   1   1   1   1 # 133693 # 133983 # 1 # partial=00
+NC_047994.1_61       -          VOG12660             -             0.0018   14.1   0.1    0.0019   14.0   0.1   1.2   1   0   0   1   1   1   1 # 31620 # 31841 # -1 # partial=00
+NC_047994.1_198      -          VOG12662             -             0.0034   12.6   0.3    0.0058   11.9   0.3   1.3   1   0   0   1   1   1   1 # 127284 # 127646 # 1 # partial=00
+NC_047994.1_198      -          VOG12665             -            3.8e-59  193.8   1.1   4.2e-59  193.7   1.1   1.0   1   0   0   1   1   1   1 # 127284 # 127646 # 1 # partial=00
+OR502445.1_117       -          VOG12683             -              0.004   12.8   0.0    0.0045   12.6   0.0   1.2   1   0   0   1   1   1   1 # 82841 # 83065 # 1 # partial=00
+OR502445.1_117       -          VOG12778             -             0.0017   13.5   0.0    0.0023   13.1   0.0   1.2   1   0   0   1   1   1   1 # 82841 # 83065 # 1 # partial=00
+OR502445.1_17        -          VOG12826             -            0.00026   16.6   1.3   0.00065   15.3   1.3   1.6   1   0   0   1   1   1   1 # 12592 # 13656 # 1 # partial=00
+OR502445.1_189       -          VOG12845             -             0.0029   13.1   0.1    0.0031   13.0   0.1   1.2   1   0   0   1   1   1   1 # 150671 # 150850 # 1 # partial=00
+NC_047994.1_123      -          VOG12847             -            1.5e-06   23.4   0.0   1.7e-06   23.2   0.0   1.1   1   0   0   1   1   1   1 # 83560 # 84153 # -1 # partial=00
+NC_047994.1_179      -          VOG12937             -            9.7e-15   50.6   0.0   1.1e-14   50.5   0.0   1.0   1   0   0   1   1   1   1 # 116825 # 117037 # -1 # partial=00
+NC_047994.1_181      -          VOG12939             -              3e-33  108.8   0.3   3.2e-33  108.7   0.3   1.0   1   0   0   1   1   1   1 # 117288 # 117437 # -1 # partial=00
+NC_047994.1_36       -          VOG12975             -             0.0013   14.1   1.0    0.0016   13.8   1.0   1.1   1   0   0   1   1   1   1 # 15835 # 15984 # -1 # partial=00
+NC_047994.1_117      -          VOG12986             -           2.9e-276  914.0   4.6  4.1e-276  913.5   4.6   1.2   1   0   0   1   1   1   1 # 73826 # 76879 # 1 # partial=00
+NC_047994.1_173      -          VOG13134             -            1.5e-35  117.1   0.8   1.6e-35  116.9   0.8   1.0   1   0   0   1   1   1   1 # 115093 # 115401 # -1 # partial=00
+NC_047994.1_172      -          VOG13134             -            2.1e-20   68.4   0.2   2.3e-20   68.3   0.2   1.0   1   0   0   1   1   1   1 # 114788 # 115093 # -1 # partial=00
+NC_047994.1_228      -          VOG13243             -            2.5e-48  158.0   7.2   2.8e-48  157.9   7.2   1.0   1   0   0   1   1   1   1 # 140383 # 140616 # 1 # partial=00
+MW600722.1_22        -          VOG13255             -             0.0013   13.8   5.8    0.0031   12.6   3.1   2.2   2   0   0   2   2   2   2 # 13010 # 13942 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/59.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/59.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/59.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:39:00 2026
+# [ok]

@@ -1,0 +1,29 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+MW600722.1_28        -          Pfam-B_7224          PB007224       0.015   10.0   2.7     0.017    9.8   2.7   1.0   1   0   0   1   1   1   0 # 19024 # 19617 # 1 # partial=00
+NC_047994.1_49       -          Pfam-B_7294          PB007294     2.6e-14   48.7   0.0   3.8e-14   48.1   0.0   1.1   1   0   0   1   1   1   1 # 23126 # 24124 # -1 # partial=00
+NC_047994.1_87       -          Pfam-B_8039          PB008039       0.036    8.4   4.8     0.046    8.0   4.8   1.2   1   0   0   1   1   1   0 # 47288 # 48403 # 1 # partial=00
+NC_047994.1_87       -          Pfam-B_8097          PB008097         0.3    5.8   6.9      0.41    5.4   6.9   1.2   1   0   0   1   1   1   0 # 47288 # 48403 # 1 # partial=00
+MW600722.1_31        -          Pfam-B_8192          PB008192      0.0025   12.3   4.2    0.0034   11.9   4.2   1.1   1   0   0   1   1   1   1 # 25916 # 27622 # 1 # partial=00
+NC_047994.1_148      -          Pfam-B_8298          PB008298        0.34    6.1   8.9      0.17    7.0   5.7   1.8   1   1   1   2   2   2   0 # 99281 # 100393 # -1 # partial=00
+NC_047994.1_98       -          Pfam-B_8875          PB008875         6.2    1.0  13.7        10    0.3  13.7   1.4   1   0   0   1   1   1   0 # 55161 # 57149 # 1 # partial=00
+NC_047994.1_87       -          Pfam-B_9267          PB009267        0.66    4.8   9.9      0.77    4.6   9.9   1.1   1   0   0   1   1   1   0 # 47288 # 48403 # 1 # partial=00
+OR502445.1_5         -          Pfam-B_9267          PB009267         1.8    3.4  24.2         3    2.7  24.2   1.4   1   0   0   1   1   1   0 # 3350 # 5677 # 1 # partial=00
+MW600722.1_28        -          Pfam-B_9439          PB009439      0.0013   13.2   5.1    0.0015   12.9   5.1   1.1   1   0   0   1   1   1   1 # 19024 # 19617 # 1 # partial=00
+MW600722.1_36        -          Pfam-B_10181         PB010181     1.5e-24   82.6   0.0     2e-24   82.2   0.0   1.2   1   0   0   1   1   1   1 # 29081 # 30844 # 1 # partial=00
+OR502445.1_125       -          Pfam-B_10181         PB010181     1.3e-08   30.2   0.0   2.2e-08   29.4   0.0   1.5   1   0   0   1   1   1   1 # 92738 # 94519 # 1 # partial=00
+NC_047994.1_16       -          Pfam-B_10181         PB010181     0.00038   15.4   0.1    0.0043   12.0   0.1   2.1   1   1   0   1   1   1   1 # 6307 # 7248 # -1 # partial=00
+NC_071149.1_74       -          Pfam-B_10536         PB010536     2.2e-29   97.5   0.0   1.4e-28   94.8   0.0   1.9   1   1   0   1   1   1   1 # 42993 # 44900 # -1 # partial=00
+NC_071150.1_77       -          Pfam-B_10536         PB010536     2.2e-29   97.5   0.0   1.4e-28   94.8   0.0   1.9   1   1   0   1   1   1   1 # 42677 # 44584 # -1 # partial=00
+NC_071151.1_77       -          Pfam-B_10536         PB010536     2.2e-29   97.5   0.0   1.4e-28   94.8   0.0   1.9   1   1   0   1   1   1   1 # 42351 # 44258 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/17.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/17.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/17.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:46 2026
+# [ok]

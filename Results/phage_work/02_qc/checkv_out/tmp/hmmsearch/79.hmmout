@@ -1,0 +1,30 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_071149.1_54       -          FAM008583            -            7.8e-20   66.6   2.1   6.1e-19   63.7   2.1   1.9   1   1   0   1   1   1   1 # 24132 # 25262 # -1 # partial=00
+NC_071149.1_65       -          FAM008661            -            0.00032   14.6   0.2    0.0013   12.6   0.2   1.7   2   0   0   2   2   2   1 # 33612 # 34070 # 1 # partial=00
+NC_071151.1_69       -          FAM008661            -            0.00032   14.6   0.3    0.0014   12.5   0.2   1.7   2   0   0   2   2   2   1 # 33620 # 34078 # 1 # partial=00
+NC_071150.1_68       -          FAM008661            -             0.0033   11.3   0.1    0.0044   10.9   0.1   1.1   1   0   0   1   1   1   1 # 33305 # 33754 # 1 # partial=00
+NC_071149.1_59       -          FAM008717            -            0.00016   16.7   1.1    0.0002   16.3   1.1   1.2   1   0   0   1   1   1   1 # 28005 # 28490 # -1 # partial=00
+NC_071150.1_62       -          FAM008717            -            0.00016   16.7   1.1    0.0002   16.3   1.1   1.2   1   0   0   1   1   1   1 # 27698 # 28183 # -1 # partial=00
+NC_071151.1_63       -          FAM008717            -            0.00016   16.7   1.1    0.0002   16.3   1.1   1.2   1   0   0   1   1   1   1 # 28025 # 28510 # -1 # partial=00
+NC_047994.1_191      -          FAM008841            -            3.9e-07   24.9   0.1   6.5e-07   24.1   0.1   1.4   1   1   0   1   1   1   1 # 120437 # 121576 # 1 # partial=00
+NC_047994.1_64       -          FAM008841            -            0.00025   15.7   0.1   0.00046   14.8   0.1   1.4   1   0   0   1   1   1   1 # 32375 # 32779 # -1 # partial=00
+NC_071151.1_22       -          FAM008891            -            1.3e-27   92.4   8.7     6e-16   54.2   1.4   2.5   2   1   1   3   3   3   2 # 9057 # 9752 # 1 # partial=00
+NC_071150.1_21       -          FAM008891            -            1.8e-27   92.0   8.9   8.8e-16   53.6   1.5   2.5   2   1   1   3   3   3   2 # 8548 # 9360 # 1 # partial=00
+NC_047994.1_46       -          FAM010079            -            1.1e-07   25.8   1.6   6.5e-07   23.3   0.2   2.1   2   0   0   2   2   2   2 # 20106 # 22349 # -1 # partial=00
+MW600722.1_12        -          FAM010160            -            3.6e-09   30.9   0.0   1.1e-08   29.3   0.0   1.7   2   0   0   2   2   2   1 # 6528 # 8642 # 1 # partial=00
+NC_047994.1_126      -          FAM010160            -            6.2e-09   30.1   0.1   4.3e-07   24.0   0.0   2.5   2   0   0   2   2   2   2 # 84782 # 88114 # -1 # partial=00
+MW600722.1_9         -          FAM010166            -            2.3e-07   26.5   0.0   4.6e-07   25.5   0.0   1.5   1   0   0   1   1   1   1 # 4340 # 5854 # 1 # partial=00
+NC_047994.1_129      -          FAM010166            -             0.0009   14.8   0.0    0.0025   13.3   0.0   1.7   1   1   0   1   1   1   1 # 89442 # 91220 # -1 # partial=00
+MW600722.1_9         -          FAM010172            -            2.6e-05   19.0   0.1    0.0091   10.7   0.0   2.3   2   0   0   2   2   2   2 # 4340 # 5854 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/79.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/79.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/79.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:39:08 2026
+# [ok]

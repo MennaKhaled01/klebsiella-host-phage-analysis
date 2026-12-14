@@ -1,0 +1,8 @@
+ani	min_aligned_fraction	ani_reading	phage_a	phage_b	full_pident	nterm_pident	cterm_pident	n_rbp_pair_hits	comparative_pattern
+			GCA_032446425.1	GCF_003308535.1	43.9	49.0		2	intermediate_or_unlinked
+			GCF_003308535.1	GCF_020475275.1	38.6	38.6		1	intermediate_or_unlinked
+			GCF_003308535.1	GCF_025630505.1	38.6	38.6		1	intermediate_or_unlinked
+			GCF_003308535.1	GCF_026411405.1	38.6	38.6		1	intermediate_or_unlinked
+98.5	89.5	same species range	GCF_020475275.1	GCF_025630505.1	100.0	100.0	100.0	1	concordant_genome_and_rbp
+98.63	96.7	same species range	GCF_020475275.1	GCF_026411405.1	99.3	100.0	98.6	1	concordant_genome_and_rbp
+97.61	85.4	same species range	GCF_025630505.1	GCF_026411405.1	99.3	100.0	98.6	1	concordant_genome_and_rbp

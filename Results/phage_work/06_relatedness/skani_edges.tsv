@@ -1,0 +1,4 @@
+Ref_file	Query_file	ANI	Align_fraction_ref	Align_fraction_query	Ref_name	Query_name
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_025630505.1.fna	/mnt/d/klebsiella/Results/phage_work/fasta/GCF_026411405.1.fna	97.61	85.42	86.37	NC_071149.1 Klebsiella phage vB_Kpn_ZCKp20p, complete genome	NC_071151.1 Klebsiella phage ZCKP2, complete genome
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_020475275.1.fna	/mnt/d/klebsiella/Results/phage_work/fasta/GCF_025630505.1.fna	98.50	90.08	89.51	NC_071150.1 Klebsiella phage ZCKP8, complete genome	NC_071149.1 Klebsiella phage vB_Kpn_ZCKp20p, complete genome
+/mnt/d/klebsiella/Results/phage_work/fasta/GCF_020475275.1.fna	/mnt/d/klebsiella/Results/phage_work/fasta/GCF_026411405.1.fna	98.63	96.65	97.12	NC_071150.1 Klebsiella phage ZCKP8, complete genome	NC_071151.1 Klebsiella phage ZCKP2, complete genome

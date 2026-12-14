@@ -1,0 +1,33 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_071149.1_65       -          VOG09800             -            2.2e-05   18.2   0.0   2.4e-05   18.1   0.0   1.0   1   0   0   1   1   1   1 # 33612 # 34070 # 1 # partial=00
+NC_071150.1_68       -          VOG09800             -            3.1e-05   17.8   0.0   3.6e-05   17.5   0.0   1.0   1   0   0   1   1   1   1 # 33305 # 33754 # 1 # partial=00
+NC_071151.1_69       -          VOG09800             -            6.7e-05   16.6   0.0   7.4e-05   16.5   0.0   1.0   1   0   0   1   1   1   1 # 33620 # 34078 # 1 # partial=00
+NC_071149.1_51       -          VOG09828             -            3.9e-52  171.3   0.1   4.3e-52  171.1   0.1   1.0   1   0   0   1   1   1   1 # 22808 # 23200 # 1 # partial=00
+NC_071150.1_55       -          VOG09828             -            3.9e-52  171.3   0.1   4.3e-52  171.1   0.1   1.0   1   0   0   1   1   1   1 # 23721 # 24113 # 1 # partial=00
+NC_071151.1_56       -          VOG09828             -            6.2e-52  170.6   0.1   6.9e-52  170.4   0.1   1.0   1   0   0   1   1   1   1 # 24128 # 24520 # 1 # partial=00
+NC_071149.1_61       -          VOG09830             -            1.2e-89  294.9   0.0   1.4e-89  294.6   0.0   1.0   1   0   0   1   1   1   1 # 28709 # 29416 # 1 # partial=00
+NC_071150.1_64       -          VOG09830             -            1.2e-89  294.9   0.0   1.4e-89  294.6   0.0   1.0   1   0   0   1   1   1   1 # 28402 # 29109 # 1 # partial=00
+NC_071151.1_65       -          VOG09830             -            1.2e-89  294.9   0.0   1.4e-89  294.6   0.0   1.0   1   0   0   1   1   1   1 # 28729 # 29436 # 1 # partial=00
+OR502445.1_94        -          VOG09852             -            1.4e-34  113.9   0.0   1.6e-34  113.7   0.0   1.0   1   0   0   1   1   1   1 # 64750 # 65142 # -1 # partial=00
+OR502445.1_21        -          VOG09887             -            0.00019   16.6   2.7    0.0045   12.1   0.1   2.4   2   1   1   3   3   3   2 # 15192 # 15986 # 1 # partial=00
+MW600722.1_30        -          VOG09907             -            3.6e-07   25.4   0.0   8.9e-07   24.1   0.0   1.6   1   0   0   1   1   1   1 # 21882 # 25844 # 1 # partial=00
+OR502445.1_59        -          VOG10079             -             0.0034   13.1   0.1    0.0036   13.0   0.1   1.1   1   0   0   1   1   1   1 # 42478 # 42666 # 1 # partial=00
+NC_047994.1_18       -          VOG10129             -             0.0021   14.0   0.0    0.0026   13.7   0.0   1.1   1   0   0   1   1   1   1 # 7621 # 7839 # -1 # partial=00
+NC_071149.1_75       -          VOG10149             -            1.8e-08   30.2  13.5   2.2e-05   20.1   4.0   2.3   2   0   0   2   2   2   2 # 44909 # 45610 # -1 # partial=00
+NC_071150.1_78       -          VOG10149             -            1.8e-08   30.2  13.5   2.2e-05   20.1   4.0   2.3   2   0   0   2   2   2   2 # 44593 # 45294 # -1 # partial=00
+NC_071151.1_78       -          VOG10149             -            1.8e-08   30.1  13.5   2.2e-05   20.1   4.0   2.3   2   0   0   2   2   2   2 # 44267 # 44968 # -1 # partial=00
+NC_047994.1_120      -          VOG10149             -            1.5e-05   20.6   3.5   1.5e-05   20.6   3.5   2.0   1   1   1   2   2   2   1 # 81707 # 82201 # -1 # partial=00
+NC_047994.1_86       -          VOG10152             -             0.0018   14.2   0.0    0.0029   13.5   0.0   1.4   1   0   0   1   1   1   1 # 46806 # 47285 # 1 # partial=00
+OR502445.1_83        -          VOG10187             -             0.0045   12.3   0.1    0.0086   11.4   0.1   1.4   1   1   0   1   1   1   1 # 57410 # 57814 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/53.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/53.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/53.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:59 2026
+# [ok]

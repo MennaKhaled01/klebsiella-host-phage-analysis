@@ -1,0 +1,7 @@
+accession	bacphlip_virulent	bacphlip_temperate	lifestyle_call	lysogeny_gene_annotations	n_lysogeny_genes	toxin_like_annotations	flanking_context_notes	n_trna	pharokka_card_hits	pharokka_vfdb_hits	amrfinder_hits	amrfinder_symbols
+GCA_017347925.1	0.999	0.001	virulent		0			0	0	0	0	
+GCA_032446425.1	0.97	0.03	virulent	translation repressor	1		translation repressor:flank_lysogeny_module=False	5	0	0	0	
+GCF_003308535.1	0.888	0.112	virulent		0	plasmid antitoxin with HTH domain	plasmid antitoxin with HTH domain:flank_toxin=False	11	0	0	0	
+GCF_020475275.1	0.9	0.1	virulent	ParB-like partition protein	1		ParB-like partition protein:flank_lysogeny_module=False	2	0	0	0	
+GCF_025630505.1	0.912	0.088	virulent	ParB-like partition protein	1		ParB-like partition protein:flank_lysogeny_module=False	1	0	0	0	
+GCF_026411405.1	0.9	0.1	virulent	ParB-like partition protein	1		ParB-like partition protein:flank_lysogeny_module=False	1	0	0	0	

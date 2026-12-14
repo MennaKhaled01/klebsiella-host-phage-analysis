@@ -1,0 +1,1 @@
+hmmsearch --noali -o /dev/null -E 10 --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/43.hmmout --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/43.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 2> /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/43.hmmout.log 

@@ -1,0 +1,25 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_047994.1_121      -          TIGR03685            TIGR03685      0.047    9.5   4.1      0.13    8.1   3.3   2.1   1   1   1   2   2   2   0 # 82173 # 83105 # -1 # partial=00
+NC_047994.1_154      -          TIGR03717            TIGR03717    1.1e-09   33.7   7.9   1.1e-09   33.7   7.9   2.7   2   1   0   2   2   2   1 # 102606 # 103580 # -1 # partial=00
+OR502445.1_181       -          TIGR04038            TIGR04038    0.00041   15.6   0.1   0.00058   15.1   0.1   1.2   1   0   0   1   1   1   1 # 145794 # 146546 # 1 # partial=00
+NC_047994.1_25       -          TIGR04075            TIGR04075    1.2e-06   22.4   4.6   3.4e-05   17.6   0.9   2.7   2   1   0   2   2   2   2 # 9969 # 10712 # -1 # partial=00
+OR502445.1_170       -          TIGR04095            TIGR04095    8.5e-14   46.8   0.1   1.5e-07   26.2   0.0   2.5   2   1   0   2   2   2   2 # 135898 # 137415 # 1 # partial=00
+MW600722.1_1         -          TIGR04120            TIGR04120    2.8e-07   25.3   0.1     8e-07   23.8   0.1   1.6   1   1   0   1   1   1   1 # 16 # 1062 # 1 # partial=00
+NC_047994.1_39       -          TIGR04189            TIGR04189     0.0029   10.1   0.0    0.0036    9.8   0.0   1.0   1   0   0   1   1   1   1 # 17086 # 17652 # -1 # partial=00
+NC_047994.1_88       -          TIGR04212            TIGR04212      0.004   10.9   0.1    0.0046   10.7   0.1   1.0   1   0   0   1   1   1   1 # 48423 # 48821 # 1 # partial=00
+NC_071149.1_47       -          TIGR04285            TIGR04285    4.2e-10   34.8   0.1   5.3e-10   34.5   0.1   1.2   1   0   0   1   1   1   1 # 21086 # 21901 # -1 # partial=00
+NC_071150.1_51       -          TIGR04285            TIGR04285    4.2e-10   34.8   0.1   5.3e-10   34.5   0.1   1.2   1   0   0   1   1   1   1 # 21999 # 22814 # -1 # partial=00
+NC_071151.1_52       -          TIGR04285            TIGR04285    5.2e-10   34.5   0.0   6.5e-10   34.2   0.0   1.2   1   0   0   1   1   1   1 # 22391 # 23206 # -1 # partial=00
+NC_047994.1_161      -          TIGR04349            TIGR04349    0.00073   14.7   0.0   0.00084   14.5   0.0   1.1   1   0   0   1   1   1   1 # 106688 # 107158 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/23.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/23.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/23.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:47 2026
+# [ok]

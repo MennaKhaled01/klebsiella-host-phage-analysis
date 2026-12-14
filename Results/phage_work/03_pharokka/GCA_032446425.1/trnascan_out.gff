@@ -1,0 +1,11 @@
+##gff-version 3
+OR502445.1	tRNAscan-SE	tRNA	87247	87320	57.2	-	.	ID=OR502445.1.trna5;Name=OR502445.1.tRNA5-GlnTTG;isotype=Gln;anticodon=TTG;gene_biotype=tRNA;
+OR502445.1	tRNAscan-SE	exon	87247	87320	.	-	.	ID=OR502445.1.trna5.exon1;Parent=OR502445.1.trna5;
+OR502445.1	tRNAscan-SE	tRNA	87446	87526	67.7	-	.	ID=OR502445.1.trna4;Name=OR502445.1.tRNA4-TyrGTA;isotype=Tyr;anticodon=GTA;gene_biotype=tRNA;
+OR502445.1	tRNAscan-SE	exon	87446	87526	.	-	.	ID=OR502445.1.trna4.exon1;Parent=OR502445.1.trna4;
+OR502445.1	tRNAscan-SE	tRNA	88115	88187	77.3	-	.	ID=OR502445.1.trna3;Name=OR502445.1.tRNA3-AsnGTT;isotype=Asn;anticodon=GTT;gene_biotype=tRNA;
+OR502445.1	tRNAscan-SE	exon	88115	88187	.	-	.	ID=OR502445.1.trna3.exon1;Parent=OR502445.1.trna3;
+OR502445.1	tRNAscan-SE	tRNA	88198	88273	51.3	-	.	ID=OR502445.1.trna2;Name=OR502445.1.tRNA2-TrpCCA;isotype=Trp;anticodon=CCA;gene_biotype=tRNA;
+OR502445.1	tRNAscan-SE	exon	88198	88273	.	-	.	ID=OR502445.1.trna2.exon1;Parent=OR502445.1.trna2;
+OR502445.1	tRNAscan-SE	tRNA	88703	88775	71.8	-	.	ID=OR502445.1.trna1;Name=OR502445.1.tRNA1-MetCAT;isotype=Met;anticodon=CAT;gene_biotype=tRNA;
+OR502445.1	tRNAscan-SE	exon	88703	88775	.	-	.	ID=OR502445.1.trna1.exon1;Parent=OR502445.1.trna1;

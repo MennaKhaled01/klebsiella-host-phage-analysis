@@ -1,0 +1,30 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_047994.1_191      -          DAP3                 PF10236.9    0.00016   16.5   0.9   0.00033   15.4   0.3   1.7   2   0   0   2   2   2   1 # 120437 # 121576 # 1 # partial=00
+OR502445.1_170       -          DEAD                 PF00270.29   2.3e-11   39.3   0.0   7.3e-11   37.6   0.0   1.8   2   0   0   2   2   2   1 # 135898 # 137415 # 1 # partial=00
+OR502445.1_199       -          DEAD                 PF00270.29     2e-05   19.9   0.2   0.00028   16.2   0.2   2.4   1   1   0   1   1   1   1 # 155491 # 157089 # 1 # partial=01
+NC_071149.1_74       -          DEAD                 PF00270.29     3e-05   19.3   0.0   7.3e-05   18.1   0.0   1.6   1   0   0   1   1   1   1 # 42993 # 44900 # -1 # partial=00
+NC_071150.1_77       -          DEAD                 PF00270.29     3e-05   19.3   0.0   7.3e-05   18.1   0.0   1.6   1   0   0   1   1   1   1 # 42677 # 44584 # -1 # partial=00
+NC_071151.1_77       -          DEAD                 PF00270.29     3e-05   19.3   0.0   7.3e-05   18.1   0.0   1.6   1   0   0   1   1   1   1 # 42351 # 44258 # -1 # partial=00
+NC_047994.1_34       -          DEAD                 PF00270.29   9.9e-05   17.7   0.1    0.0018   13.6   0.1   2.4   1   1   0   1   1   1   1 # 14531 # 15340 # -1 # partial=00
+OR502445.1_53        -          DnaB                 PF00772.21   0.00032   16.3   0.2   0.00084   15.0   0.2   1.7   1   0   0   1   1   1   1 # 38662 # 40089 # 1 # partial=00
+MW600722.1_9         -          DnaB_C               PF03796.15   2.8e-16   55.1   0.0   4.3e-16   54.5   0.0   1.2   1   0   0   1   1   1   1 # 4340 # 5854 # 1 # partial=00
+NC_047994.1_129      -          DnaB_C               PF03796.15     7e-15   50.5   0.0   1.1e-14   49.9   0.0   1.2   1   0   0   1   1   1   1 # 89442 # 91220 # -1 # partial=00
+OR502445.1_53        -          DnaB_C               PF03796.15   7.4e-15   50.5   0.0   3.9e-14   48.1   0.0   1.9   2   0   0   2   2   2   1 # 38662 # 40089 # 1 # partial=00
+OR502445.1_87        -          DNA_gyraseB          PF00204.25   2.2e-19   65.1   0.0   5.1e-19   63.9   0.0   1.6   1   0   0   1   1   1   1 # 59798 # 61708 # -1 # partial=00
+MW600722.1_1         -          DNA_ligase_C         PF17879.1      5e-40  131.5   0.9   3.4e-26   87.0   0.2   2.4   1   1   1   2   2   2   2 # 16 # 1062 # 1 # partial=00
+NC_071150.1_58       -          DNA_ligase_C         PF17879.1     0.0022   13.6   0.1      0.41    6.3   0.0   2.1   1   1   1   2   2   2   2 # 24993 # 25376 # 1 # partial=00
+NC_071149.1_55       -          DNA_ligase_C         PF17879.1     0.0047   12.5   0.1      0.39    6.3   0.0   2.1   1   1   1   2   2   2   2 # 25380 # 25763 # 1 # partial=00
+MW600722.1_34        -          DNA_Packaging_2      PF11123.8    8.1e-35  114.5   0.3   9.2e-35  114.3   0.3   1.0   1   0   0   1   1   1   1 # 28298 # 28564 # 1 # partial=00
+NC_047994.1_138      -          DS                   PF01916.17    0.0052   11.5   0.0    0.0062   11.3   0.0   1.1   1   0   0   1   1   1   1 # 95357 # 95878 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/3.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/3.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/3.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:49 2026
+# [ok]

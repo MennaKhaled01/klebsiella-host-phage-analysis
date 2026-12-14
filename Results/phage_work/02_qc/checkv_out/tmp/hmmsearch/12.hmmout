@@ -1,0 +1,39 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+OR502445.1_5         -          SbcCD_C              PF13558.6    5.6e-06   22.1   0.0   1.4e-05   20.8   0.0   1.7   1   0   0   1   1   1   1 # 3350 # 5677 # 1 # partial=00
+OR502445.1_189       -          Sensor               PF13796.6      0.001   14.7   0.0     0.001   14.7   0.0   1.0   1   0   0   1   1   1   1 # 150671 # 150850 # 1 # partial=00
+OR502445.1_97        -          Sigma70_r4           PF04545.16   0.00095   14.2   0.1      0.01   10.9   0.0   2.7   3   0   0   3   3   3   1 # 65911 # 67497 # -1 # partial=00
+NC_071151.1_52       -          Sigma70_r4_2         PF08281.12   2.7e-05   19.3   0.0    0.0001   17.5   0.0   1.9   2   0   0   2   2   2   1 # 22391 # 23206 # -1 # partial=00
+NC_071149.1_47       -          Sigma70_r4_2         PF08281.12   2.7e-05   19.3   0.0    0.0001   17.5   0.0   1.9   2   0   0   2   2   2   1 # 21086 # 21901 # -1 # partial=00
+NC_071150.1_51       -          Sigma70_r4_2         PF08281.12   2.7e-05   19.3   0.0    0.0001   17.5   0.0   1.9   2   0   0   2   2   2   1 # 21999 # 22814 # -1 # partial=00
+NC_047994.1_11       -          SIR2                 PF02146.17     2e-22   75.5   0.1     1e-19   66.6   0.1   2.8   1   1   0   1   1   1   1 # 3249 # 4049 # -1 # partial=00
+NC_047994.1_93       -          SIR2                 PF02146.17    0.0044   12.5   0.1    0.0067   11.9   0.1   1.2   1   0   0   1   1   1   1 # 51341 # 51781 # 1 # partial=00
+OR502445.1_136       -          SlyX                 PF04102.12   0.00028   17.0   0.6   0.00033   16.8   0.6   1.3   1   0   0   1   1   1   1 # 113890 # 114138 # 1 # partial=00
+NC_047994.1_148      -          SlyX                 PF04102.12       1.4    5.2  19.3    0.0077   12.4   0.8   4.2   3   1   1   4   4   4   0 # 99281 # 100393 # -1 # partial=00
+OR502445.1_5         -          SlyX                 PF04102.12       1.8    4.8  28.1    0.0044   13.2   1.3   5.0   4   1   2   6   6   6   0 # 3350 # 5677 # 1 # partial=00
+OR502445.1_5         -          SMC_N                PF02463.19   9.5e-07   24.0  18.9   6.5e-06   21.2  18.9   2.2   1   1   0   1   1   1   1 # 3350 # 5677 # 1 # partial=00
+OR502445.1_93        -          SprB                 PF13573.6    6.9e-06   21.3   2.1   2.8e-05   19.4   2.1   2.0   1   0   0   1   1   1   1 # 63962 # 64771 # -1 # partial=00
+NC_071149.1_56       -          SprB                 PF13573.6    0.00026   16.3   1.9   0.00026   16.3   1.9   2.3   2   0   0   2   2   2   1 # 26297 # 27049 # 1 # partial=00
+NC_071150.1_59       -          SprB                 PF13573.6    0.00026   16.3   1.9   0.00026   16.3   1.9   2.3   2   0   0   2   2   2   1 # 25990 # 26742 # 1 # partial=00
+NC_071151.1_60       -          SprB                 PF13573.6    0.00026   16.3   1.9   0.00026   16.3   1.9   2.3   2   0   0   2   2   2   1 # 26317 # 27069 # 1 # partial=00
+MW600722.1_11        -          TA_inhibitor         PF17574.2      2e-30  100.3   0.2   2.3e-30  100.1   0.2   1.1   1   0   0   1   1   1   1 # 6176 # 6460 # 1 # partial=00
+NC_047994.1_148      -          TelA                 PF05816.11   9.9e-38  125.5  23.5   1.2e-37  125.2  23.5   1.0   1   0   0   1   1   1   1 # 99281 # 100393 # -1 # partial=00
+NC_047994.1_84       -          Terminase_6          PF03237.15   4.7e-25   84.0   0.0   7.3e-25   83.4   0.0   1.3   1   0   0   1   1   1   1 # 42970 # 45045 # 1 # partial=00
+OR502445.1_143       -          Terminase_6          PF03237.15   7.5e-14   47.4   0.2   1.5e-13   46.4   0.2   1.5   1   0   0   1   1   1   1 # 117514 # 119730 # 1 # partial=00
+MW600722.1_36        -          Terminase_6          PF03237.15   3.3e-05   19.2   0.0   6.6e-05   18.1   0.0   1.5   1   0   0   1   1   1   1 # 29081 # 30844 # 1 # partial=00
+OR502445.1_23        -          Terminase_6          PF03237.15   0.00021   16.5   0.0   0.00038   15.7   0.0   1.5   1   1   0   1   1   1   1 # 16774 # 17616 # 1 # partial=00
+OR502445.1_143       -          Terminase_6C         PF17289.2      6e-08   28.5   0.0   1.3e-07   27.3   0.0   1.6   1   0   0   1   1   1   1 # 117514 # 119730 # 1 # partial=00
+NC_047994.1_84       -          Terminase_6C         PF17289.2    7.3e-06   21.7   0.0   5.6e-05   18.8   0.0   2.3   2   0   0   2   2   2   1 # 42970 # 45045 # 1 # partial=00
+NC_047994.1_116      -          TetR_C_4             PF08359.11    0.0052   12.5   4.3    0.0062   12.2   4.3   1.1   1   0   0   1   1   1   1 # 73487 # 73822 # 1 # partial=00
+OR502445.1_174       -          TFIIE_alpha          PF02002.17    0.0034   12.8   0.0    0.0062   11.9   0.0   1.4   1   0   0   1   1   1   1 # 139853 # 140275 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/12.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/12.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/12.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:41 2026
+# [ok]

@@ -1,0 +1,30 @@
+OR502445.1.trna1 (88775-88703)	Length: 73 bp
+Type: Met	Anticodon: CAT at 34-36 (88742-88740)	Score: 71.8
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |  
+Seq: GGTCCTGTAGCTCAGTGGTtAGAGCAGTCGACTCATAATCGATTGGtCATTGGTTCAAAACCAATCAGGATCA
+Str: >>>>>>>..>>>>........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<.
+
+OR502445.1.trna2 (88273-88198)	Length: 76 bp
+Type: Trp	Anticodon: CCA at 34-36 (88240-88238)	Score: 51.3
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *
+Seq: GTGCCCTTGTTCTAGCGGCtATGAGGTCGGTCTCCAAAACCGTACAaCCCAGGTTCGAGTCCTGGAGGGCAtgcCA
+Str: >>>>>>>..>>>..........<<<..>>>>.......<<<<......>>>>>.......<<<<<<<<<<<...<.
+
+OR502445.1.trna3 (88187-88115)	Length: 73 bp
+Type: Asn	Anticodon: GTT at 34-36 (88154-88152)	Score: 77.3
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |  
+Seq: GATGGTGTAGTTCAGTCGGTAGAACGGTGGACTGTTAATCCATATGtCGCAGGTTCAAGTCCTGCCACCATCG
+Str: >>>>>>>..>>>>........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<.
+
+OR502445.1.trna4 (87526-87446)	Length: 81 bp
+Type: Tyr	Anticodon: GTA at 35-37 (87492-87490)	Score: 67.7
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |    *    |
+Seq: GGGGGAGTACCAGAGTGGTcaAATGGGCCTGACTGTAAATCAGGTGTTTcggCTtCGGTAGTTCGAATCTACCCTCCCCCA
+Str: >>>>>>>..>>>...........<<<.>>>>>.......<<<<<............>>>>>.......<<<<<<<<<<<<.
+
+OR502445.1.trna5 (87320-87247)	Length: 74 bp
+Type: Gln	Anticodon: TTG at 33-35 (87288-87286)	Score: 57.2
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |   
+Seq: AGGAGCATAGCCAAGCGGTAAGGCAATGGGCTTTGATCCCATGAtCTCAGGTTCGAATCCTGGTGCTCCTtccA
+Str: >>>>>>>..>>>.........<<<.>>>>>.......<<<<<....>>>>>.......<<<<<<<<<<<<....
+

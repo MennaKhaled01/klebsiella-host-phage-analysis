@@ -1,0 +1,23 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_047994.1_178      -          Opacity              PF02462.15   0.00057   15.5   0.0   0.00079   15.1   0.0   1.2   1   0   0   1   1   1   1 # 116515 # 116832 # -1 # partial=00
+OR502445.1_121       -          PALP                 PF00291.25   2.5e-06   22.6   0.0   5.1e-06   21.6   0.0   1.4   1   1   0   1   1   1   1 # 84876 # 86246 # -1 # partial=00
+OR502445.1_160       -          PDH                  PF02153.17   0.00038   15.0   0.0   0.00043   14.9   0.0   1.0   1   0   0   1   1   1   1 # 131054 # 131290 # 1 # partial=00
+NC_047994.1_86       -          Peptidase_S78_2      PF14550.6    1.2e-15   53.2   0.0   1.6e-15   52.8   0.0   1.1   1   0   0   1   1   1   1 # 46806 # 47285 # 1 # partial=00
+NC_071151.1_66       -          Phage_HK97_TLTM      PF06120.11   6.7e-23   76.8   5.8   6.7e-23   76.8   5.8   4.4   3   1   0   5   5   5   1 # 29436 # 32717 # 1 # partial=00
+NC_071150.1_65       -          Phage_HK97_TLTM      PF06120.11   5.3e-22   73.8  15.3   5.3e-22   73.8  15.3   4.0   2   1   1   4   4   4   2 # 29109 # 32402 # 1 # partial=00
+NC_071149.1_62       -          Phage_HK97_TLTM      PF06120.11   1.4e-21   72.5  15.2   1.4e-21   72.5  15.2   4.1   2   1   1   4   4   4   2 # 29416 # 32709 # 1 # partial=00
+OR502445.1_189       -          Phage_holin_2_4      PF16082.5      0.024    9.9   4.5     0.039    9.3   4.5   1.4   1   1   0   1   1   1   0 # 150671 # 150850 # 1 # partial=00
+OR502445.1_165       -          Phasin_2             PF09361.10   0.00079   15.2   0.2     0.011   11.5   0.2   2.3   1   1   1   2   2   2   2 # 132707 # 133435 # 1 # partial=00
+NC_047994.1_17       -          PhetRS_B1            PF18262.1     0.0038   13.0   0.1     0.017   10.9   0.0   1.9   2   0   0   2   2   2   1 # 7339 # 7611 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/10.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/10.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/10.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:41 2026
+# [ok]

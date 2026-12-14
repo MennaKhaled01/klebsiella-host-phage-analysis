@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+OR502445.1_9         -          Pfam-B_12829         PB012829     0.00013   17.2   0.7    0.0002   16.5   0.1   1.6   2   0   0   2   2   2   1 # 6521 # 7138 # 1 # partial=00
+NC_047994.1_64       -          Pfam-B_14262         PB014262     0.00054   15.1   0.0    0.0011   14.2   0.0   1.5   1   0   0   1   1   1   1 # 32375 # 32779 # -1 # partial=00
+OR502445.1_46        -          Pfam-B_14262         PB014262     0.00062   14.9   0.0    0.0013   13.9   0.0   1.5   1   0   0   1   1   1   1 # 33941 # 34603 # 1 # partial=00
+NC_047994.1_110      -          Pfam-B_14582         PB014582     1.8e-05   20.3   0.0   2.2e-05   20.0   0.0   1.0   1   0   0   1   1   1   1 # 69194 # 69502 # 1 # partial=00
+OR502445.1_73        -          Pfam-B_14837         PB014837     0.00042   14.9   0.0   0.00051   14.6   0.0   1.0   1   0   0   1   1   1   1 # 52523 # 53140 # 1 # partial=00
+NC_047994.1_30       -          Pfam-B_15504         PB015504     5.6e-24   80.4   0.0   6.5e-24   80.2   0.0   1.1   1   0   0   1   1   1   1 # 12329 # 12838 # -1 # partial=00
+NC_047994.1_87       -          Pfam-B_15783         PB015783        0.54    5.4   7.1      0.71    5.0   7.1   1.2   1   0   0   1   1   1   0 # 47288 # 48403 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/18.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/18.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/18.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:44 2026
+# [ok]

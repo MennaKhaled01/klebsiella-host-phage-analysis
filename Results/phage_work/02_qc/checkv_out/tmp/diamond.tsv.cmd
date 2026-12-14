@@ -1,0 +1,1 @@
+diamond blastp --outfmt 6 --evalue 1e-5 --query-cover 50 --subject-cover 50 -k 10000 --query /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa --db /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/genome_db/checkv_reps.dmnd --threads 8 > /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/diamond.tsv 2> /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/diamond.tsv.log

@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_071151.1_78       -          FapA                 PF03961.13    0.0049   11.0   1.2    0.0055   10.8   1.2   1.1   1   0   0   1   1   1   1 # 44267 # 44968 # -1 # partial=00
+NC_071149.1_16       -          FeoB_C               PF07664.12     0.028    9.7   4.6      0.37    6.1   0.1   2.2   2   0   0   2   2   2   0 # 6185 # 6385 # 1 # partial=00
+NC_047994.1_133      -          Glycos_transf_2      PF00535.26    0.0037   12.6   0.1     0.011   11.0   0.1   1.9   2   1   0   2   2   2   1 # 93400 # 94083 # -1 # partial=00
+OR502445.1_97        -          GntR                 PF00392.21    0.0084   11.3   0.7      0.13    7.5   0.0   2.8   3   0   0   3   3   3   1 # 65911 # 67497 # -1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/7.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/7.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/7.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:39:03 2026
+# [ok]

@@ -1,0 +1,23 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_071149.1_70       -          MBG_2                PF18676.1     0.0036   13.5   0.0    0.0062   12.7   0.0   1.4   1   0   0   1   1   1   1 # 40841 # 41116 # -1 # partial=00
+NC_071150.1_73       -          MBG_2                PF18676.1     0.0036   13.5   0.0    0.0062   12.7   0.0   1.4   1   0   0   1   1   1   1 # 40525 # 40800 # -1 # partial=00
+NC_047994.1_25       -          Metallophos_2        PF12850.7    2.6e-10   36.3   0.0   6.7e-10   34.9   0.0   1.7   1   1   0   1   1   1   1 # 9969 # 10712 # -1 # partial=00
+NC_047994.1_38       -          NAD_binding_4        PF07993.12   2.8e-09   32.0   0.5   1.4e-08   29.7   0.5   1.9   1   1   0   1   1   1   1 # 16250 # 17092 # -1 # partial=00
+OR502445.1_174       -          NAD_binding_9        PF13454.6      0.004   12.7   0.1    0.0057   12.2   0.0   1.2   1   1   0   1   1   1   1 # 139853 # 140275 # 1 # partial=00
+OR502445.1_182       -          NapD                 PF03927.13    0.0015   14.1   0.9    0.0032   13.1   0.8   1.7   1   1   0   1   1   1   1 # 146611 # 146967 # 1 # partial=00
+NC_071149.1_45       -          NifU                 PF01106.17    0.0026   13.5   0.0     0.007   12.1   0.0   1.7   1   1   0   2   2   2   1 # 20566 # 20742 # -1 # partial=00
+NC_071149.1_2        -          NurA                 PF09376.10    0.0036   12.5   0.0    0.0041   12.3   0.0   1.1   1   0   0   1   1   1   1 # 490 # 768 # 1 # partial=00
+NC_071150.1_2        -          NurA                 PF09376.10    0.0036   12.5   0.0    0.0041   12.3   0.0   1.1   1   0   0   1   1   1   1 # 513 # 791 # 1 # partial=00
+NC_071151.1_2        -          NurA                 PF09376.10    0.0036   12.5   0.0    0.0041   12.3   0.0   1.1   1   0   0   1   1   1   1 # 484 # 762 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/9.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/9.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/9.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:39:07 2026
+# [ok]

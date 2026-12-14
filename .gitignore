@@ -1,4 +1,4 @@
-*
+# Allow directories and key project files
 !*/
 !.gitignore
 !LICENSE
@@ -8,14 +8,16 @@
 !scripts/
 !scripts/**
 !Results/
-!Results/*.png
-!Results/*.tsv
-!Results/*.txt
+!Results/**
 !results/
-!results/*.tsv
-!results/*.txt
+!results/**
+!figures/
+!figures/**
 !*.txt
 !*.tsv
+!*.png
+
+# Ignore large / raw sequence files, databases, and logs
 *.zip
 *.tar.gz
 *.fna
@@ -25,6 +27,7 @@
 *.fq
 *.gz
 *.log
+*.dmnd
 Data/kp_Bacterial_Genomes/
 Data/kp_Bacterial_Genomes/**
 Data/kp_Phage_assemblies/
@@ -33,12 +36,10 @@ Data/Reference/
 Data/Reference/**
 Data/phage_dbs/
 Data/phage_dbs/**
-results/phage_work/
-results/phage_work/**
-Results/phage_work/
-Results/phage_work/**
 logs/
 logs/**
+
+# Ignore cache / build / OS junk
 __pycache__/
 *.py[cod]
 *$py.class
@@ -48,3 +49,9 @@ __pycache__/
 .Ruserdata/
 .DS_Store
 Thumbs.db
+
+# Ignore large intermediate protein/annotation files
+*.faa
+*.prt
+**/protein_files/
+**/protein_files/**

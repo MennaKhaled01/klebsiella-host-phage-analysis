@@ -1,0 +1,26 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_047994.1_37       -          FAM006028            -            0.00062   15.5   0.1    0.0022   13.7   0.1   1.8   1   1   0   1   1   1   1 # 15990 # 16250 # -1 # partial=00
+OR502445.1_42        -          FAM006047            -            6.6e-05   16.8   0.3   0.00014   15.7   0.0   1.5   2   0   0   2   2   2   1 # 30974 # 31681 # 1 # partial=00
+NC_071149.1_54       -          FAM006069            -            3.1e-08   28.3   2.9   4.5e-08   27.8   2.9   1.2   1   0   0   1   1   1   1 # 24132 # 25262 # -1 # partial=00
+OR502445.1_145       -          FAM006088            -            7.8e-05   17.8   0.8   0.00012   17.3   0.8   1.3   1   1   0   1   1   1   1 # 121740 # 122195 # 1 # partial=00
+OR502445.1_173       -          FAM006091            -            2.2e-37  124.2   0.1   2.5e-37  124.0   0.1   1.1   1   0   0   1   1   1   1 # 138861 # 139850 # 1 # partial=00
+OR502445.1_176       -          FAM006108            -            1.6e-11   39.5   0.0   2.5e-10   35.6   0.0   2.1   1   1   1   2   2   2   1 # 140785 # 141651 # 1 # partial=00
+NC_047994.1_58       -          FAM006108            -              7e-07   24.4   1.7   8.7e-06   20.9   1.7   2.1   1   1   0   1   1   1   1 # 29534 # 30259 # -1 # partial=00
+NC_047994.1_165      -          FAM006108            -             0.0021   13.1   0.1    0.0023   13.0   0.1   1.1   1   0   0   1   1   1   1 # 110967 # 111218 # -1 # partial=00
+OR502445.1_173       -          FAM006109            -            6.5e-18   60.1   0.0   2.8e-14   48.1   0.1   2.6   3   0   0   3   3   3   2 # 138861 # 139850 # 1 # partial=00
+OR502445.1_173       -          FAM006185            -            1.4e-34  114.8   0.1   1.6e-34  114.6   0.1   1.1   1   0   0   1   1   1   1 # 138861 # 139850 # 1 # partial=00
+OR502445.1_5         -          FAM006312            -               0.23    4.2  39.6     0.018    8.0  19.8   2.4   1   1   1   2   2   2   0 # 3350 # 5677 # 1 # partial=00
+NC_047994.1_252      -          FAM006338            -             0.0026   12.2   0.0    0.0027   12.1   0.0   1.1   1   0   0   1   1   1   1 # 148117 # 148389 # 1 # partial=00
+NC_047994.1_195      -          FAM006361            -            3.4e-46  152.6   0.8   4.3e-46  152.3   0.8   1.0   1   0   0   1   1   1   1 # 123673 # 124215 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/78.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/78.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/78.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:39:07 2026
+# [ok]

@@ -1,0 +1,12 @@
+NC_071150.1.trna1 (25532-25459)	Length: 74 bp
+Type: Arg	Anticodon: TCT at 35-37 (25498-25496)	Score: 61.5
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |   
+Seq: GCACCATTAGCTCATCAGGAtAGAGCAATTGCCTTCTAAGCAATCGGtAACTGGTTCGAATCCAGTATGGTGCA
+Str: >>>>>>>..>>>>.........<<<<.>>>>>.......<<<<<.....>>>>>.......<<<<<<<<<<<<.
+
+NC_071150.1.trna2 (25452-25379)	Length: 74 bp
+Type: Met	Anticodon: CAT at 35-37 (25418-25416)	Score: 57.9
+         *    |    *    |    *    |    *    |    *    |    *    |    *    |   
+Seq: TCCCGTTTAGCTTAACTGGTtAAAGCACCCGACTCATAATCGGATGAtTACAGGTTCGAATCCTGTCGCGGGAA
+Str: >>>>>>...>>>>.........<<<<..>>>>.......<<<<......>>>>>.......<<<<<.<<<<<<.
+

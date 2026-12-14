@@ -1,0 +1,23 @@
+##gff-version 3
+NC_047994.1	tRNAscan-SE	tRNA	38743	38817	60.9	+	.	ID=NC_047994.1.trna1;Name=NC_047994.1.tRNA1-MetCAT;isotype=Met;anticodon=CAT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	38743	38817	.	+	.	ID=NC_047994.1.trna1.exon1;Parent=NC_047994.1.trna1;
+NC_047994.1	tRNAscan-SE	tRNA	38820	38894	57.0	+	.	ID=NC_047994.1.trna2;Name=NC_047994.1.tRNA2-ArgTCT;isotype=Arg;anticodon=TCT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	38820	38894	.	+	.	ID=NC_047994.1.trna2.exon1;Parent=NC_047994.1.trna2;
+NC_047994.1	tRNAscan-SE	tRNA	39224	39309	56.2	+	.	ID=NC_047994.1.trna3;Name=NC_047994.1.tRNA3-SerGCT;isotype=Ser;anticodon=GCT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	39224	39309	.	+	.	ID=NC_047994.1.trna3.exon1;Parent=NC_047994.1.trna3;
+NC_047994.1	tRNAscan-SE	tRNA	39440	39527	43.8	+	.	ID=NC_047994.1.trna4;Name=NC_047994.1.tRNA4-TyrGTA;isotype=Tyr;anticodon=GTA;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	39440	39527	.	+	.	ID=NC_047994.1.trna4.exon1;Parent=NC_047994.1.trna4;
+NC_047994.1	tRNAscan-SE	tRNA	39534	39619	63.1	+	.	ID=NC_047994.1.trna5;Name=NC_047994.1.tRNA5-AsnGTT;isotype=Asn;anticodon=GTT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	39534	39619	.	+	.	ID=NC_047994.1.trna5.exon1;Parent=NC_047994.1.trna5;
+NC_047994.1	tRNAscan-SE	tRNA	39711	39785	50.1	+	.	ID=NC_047994.1.trna6;Name=NC_047994.1.tRNA6-ThrTGT;isotype=Thr;anticodon=TGT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	39711	39785	.	+	.	ID=NC_047994.1.trna6.exon1;Parent=NC_047994.1.trna6;
+NC_047994.1	tRNAscan-SE	tRNA	40813	40886	59.2	+	.	ID=NC_047994.1.trna7;Name=NC_047994.1.tRNA7-GlyTCC;isotype=Gly;anticodon=TCC;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	40813	40886	.	+	.	ID=NC_047994.1.trna7.exon1;Parent=NC_047994.1.trna7;
+NC_047994.1	tRNAscan-SE	tRNA	40985	41060	49.8	+	.	ID=NC_047994.1.trna8;Name=NC_047994.1.tRNA8-GlnTTG;isotype=Gln;anticodon=TTG;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	40985	41060	.	+	.	ID=NC_047994.1.trna8.exon1;Parent=NC_047994.1.trna8;
+NC_047994.1	tRNAscan-SE	tRNA	41155	41231	71.5	+	.	ID=NC_047994.1.trna9;Name=NC_047994.1.tRNA9-ProTGG;isotype=Pro;anticodon=TGG;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	41155	41231	.	+	.	ID=NC_047994.1.trna9.exon1;Parent=NC_047994.1.trna9;
+NC_047994.1	tRNAscan-SE	tRNA	41238	41311	64.2	+	.	ID=NC_047994.1.trna10;Name=NC_047994.1.tRNA10-IleGAT;isotype=Ile;anticodon=GAT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	41238	41311	.	+	.	ID=NC_047994.1.trna10.exon1;Parent=NC_047994.1.trna10;
+NC_047994.1	tRNAscan-SE	tRNA	41391	41468	47.3	+	.	ID=NC_047994.1.trna11;Name=NC_047994.1.tRNA11-MetCAT;isotype=Met;anticodon=CAT;gene_biotype=tRNA;
+NC_047994.1	tRNAscan-SE	exon	41391	41468	.	+	.	ID=NC_047994.1.trna11.exon1;Parent=NC_047994.1.trna11;

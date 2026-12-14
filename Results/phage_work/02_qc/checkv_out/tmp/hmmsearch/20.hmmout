@@ -1,0 +1,30 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NC_071149.1_69       -          TIGR00235            TIGR00235     0.0016   13.5   0.1    0.0033   12.5   0.1   1.4   1   0   0   1   1   1   1 # 39807 # 40844 # -1 # partial=00
+NC_071150.1_72       -          TIGR00235            TIGR00235     0.0016   13.5   0.1    0.0033   12.5   0.1   1.4   1   0   0   1   1   1   1 # 39491 # 40528 # -1 # partial=00
+NC_047994.1_82       -          TIGR00293            TIGR00293      0.071    8.7   8.1     0.011   11.4   3.8   1.8   2   1   0   2   2   2   0 # 42333 # 42725 # 1 # partial=00
+MW600722.1_34        -          TIGR00400            TIGR00400     0.0017   12.6   0.2    0.0019   12.4   0.2   1.1   1   0   0   1   1   1   1 # 28298 # 28564 # 1 # partial=00
+OR502445.1_185       -          TIGR00517            TIGR00517    5.8e-09   31.2   3.6   1.6e-08   29.8   3.4   1.7   1   1   1   2   2   2   1 # 149354 # 149677 # 1 # partial=00
+NC_047994.1_129      -          TIGR00646            TIGR00646    1.3e-05   20.3   0.0   2.4e-05   19.4   0.0   1.5   1   0   0   1   1   1   1 # 89442 # 91220 # -1 # partial=00
+NC_071151.1_49       -          TIGR00663            TIGR00663    1.6e-12   42.5   0.1   2.7e-08   28.6   0.0   2.2   1   1   1   2   2   2   2 # 21338 # 21916 # -1 # partial=00
+NC_071149.1_44       -          TIGR00663            TIGR00663    8.8e-12   40.0   0.1   2.7e-07   25.2   0.0   2.5   1   1   1   2   2   2   2 # 20033 # 20611 # -1 # partial=00
+NC_071150.1_48       -          TIGR00663            TIGR00663    8.8e-12   40.0   0.1   2.7e-07   25.2   0.0   2.5   1   1   1   2   2   2   2 # 20946 # 21524 # -1 # partial=00
+OR502445.1_198       -          TIGR00987            TIGR00987    9.1e-18   59.9   0.0   9.3e-18   59.9   0.0   1.0   1   0   0   1   1   1   1 # 155087 # 155365 # 1 # partial=00
+OR502445.1_198       -          TIGR00988            TIGR00988    1.2e-19   66.0   0.1   1.3e-19   65.9   0.1   1.0   1   0   0   1   1   1   1 # 155087 # 155365 # 1 # partial=00
+NC_047994.1_16       -          TIGR01033            TIGR01033     0.0029   12.8   0.0    0.0048   12.1   0.0   1.3   1   0   0   1   1   1   1 # 6307 # 7248 # -1 # partial=00
+OR502445.1_86        -          TIGR01063            TIGR01063    3.6e-21   70.2   0.1   4.3e-20   66.6   0.0   2.0   2   0   0   2   2   2   2 # 58465 # 59796 # -1 # partial=00
+OR502445.1_198       -          TIGR01201            TIGR01201    0.00016   17.0   0.1   0.00017   17.0   0.1   1.1   1   0   0   1   1   1   1 # 155087 # 155365 # 1 # partial=00
+NC_047994.1_39       -          TIGR01221            TIGR01221    1.4e-68  225.6   0.0   1.6e-68  225.4   0.0   1.0   1   0   0   1   1   1   1 # 17086 # 17652 # -1 # partial=00
+NC_047994.1_64       -          TIGR01313            TIGR01313     0.0025   13.0   0.0    0.0029   12.8   0.0   1.3   1   0   0   1   1   1   1 # 32375 # 32779 # -1 # partial=00
+OR502445.1_46        -          TIGR01313            TIGR01313      0.004   12.3   0.0      0.15    7.2   0.0   2.2   2   0   0   2   2   2   2 # 33941 # 34603 # 1 # partial=00
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/20.hmm
+# Target file:     /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa
+# Option settings: hmmsearch -o /dev/null --tblout /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/hmmsearch/20.hmmout --noali -E 10 --cpu 0 /mnt/d/klebsiella/phage_dbs/checkv/checkv-db-v1.5/hmm_db/checkv_hmms/20.hmm /mnt/d/klebsiella/phage_work/02_qc/checkv_out/tmp/proteins.faa 
+# Current dir:     /mnt/d/klebsiella
+# Date:            Sat Dec  5 21:38:44 2026
+# [ok]
